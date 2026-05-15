@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Rivas | Portafolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(216, 34, 34, 0.8); backdrop-filter: blur(10px); }
+        .media-card:hover img, .media-card:hover video { transform: scale(1.03); transition: all 0.4s ease; }
+    </style>
+</head>
+<section id="Inicio" class="py-24 bg-purple-100 border-y border-zinc-100">
+    <nav class="glass fixed w-full z-50 top-0 border-b border-zinc-00">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="font-bold text-lg tracking-tighter italic">DANIEL RIVAS</a>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-white-1000">
+                    <a href="#experiencia" class="hover:text-white transition">Experiencia</a>
+                    <a href="#portafolio" class="hover:text-white transition">Portafolio</a>
+                    <a href="#contacto" class="hover:text-white transition">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <header class="pt-40 pb-24 bg-zinc-1000">
+        <div class="max-w-5xl mx-auto px-6">
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6">
+                Producción, Diseño <br> <span class="text-zinc-700">& Eventos.</span>
+            </h1>
+            <p class="text-xl text-zinc-700 max-w-2xl font-light leading-relaxed mb-10">
+                Creando impacto visual y sonoro. Soluciones directas para marcas que buscan destacar.
+            </p>
+            <a href="#portafolio" class="bg-zinc-900 text-white px-8 py-4 rounded-full text-sm font-medium hover:bg-zinc-800 transition shadow-xl">
+                Explorar portafolio
+            </a>
+        </div>
+    </header>
+</section>
+    <section id="experiencia" class="py-24 border-t border-zinc-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-xs font-bold tracking-widest text-zinc-400 uppercase mb-12">Capacidades</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="text-lg font-bold mb-3 italic">Audiovisual</h3>
+                    <p class="text-zinc-500 text-sm leading-relaxed">
+                        Grabación, edición y post-producción. Cobertura técnica para marcas como <strong>Arturos Venezuela</strong>, centros comerciales y emprendedores.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-3 italic">Diseño & Branding</h3>
+                    <p class="text-zinc-500 text-sm leading-relaxed">
+                        Identidad visual y piezas publicitarias funcionales. Gestión creativa para <strong>CC Cascada</strong> e Inu Producciones como empresa englobada.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-3 italic">Música & Audio</h3>
+                    <p class="text-zinc-500 text-sm leading-relaxed">
+                        Producción de instrumentales, efectos de sonido y diseño sonoro original para contenido digital y eventos en vivo.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-3 italic">Logística de Eventos</h3>
+                    <p class="text-zinc-500 text-sm leading-relaxed">
+                        Organización integral. Operador técnico en eventos deportivos como <strong>Gulima Ultrail</strong> y turismo de aventura con <strong>Cafe Naiguata</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+ <section id="portafolio" class="py-24 bg-zinc-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-16">
+   
+                <h2 class="text-3xl font-bold mb-2 italic">Portafolio Seleccionado</h2>
+                <p class="text-zinc-500">Muestra visual de trabajos realizados en video, foto y diseño.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="media-card overflow-hidden rounded-2xl bg-zinc-800">
+                    <video src="CNMotocross x inu prod.mp4" controls class="w-full h-64 object-cover"></video>
+                    <div class="p-4"><p class="text-xs font-medium uppercase tracking-widest text-zinc-500">Reel / Motocross</p></div>
+                </div>
+
+                <div class="media-card overflow-hidden rounded-2xl bg-zinc-800">
+                    <video src="video_2026-05-14_23-40-22.mp4" controls class="w-full h-64 object-cover"></video>
+                    <div class="p-4"><p class="text-xs font-medium uppercase tracking-widest text-zinc-500">Contenido RRSS / Producto</p></div>
+                </div>
+
+                <div class="media-card overflow-hidden rounded-2xl bg-zinc-800">
+                    <img src="photo_2026-05-14_20-45-42.jpg" alt="Music Production" class="w-full h-64 object-cover">
+                    <div class="p-4"><p class="text-xs font-medium uppercase tracking-widest text-zinc-500">Audio / Beatmaking</p></div>
+                </div>
+
+                <div class="media-card overflow-hidden rounded-2xl bg-zinc-800">
+                    <img src="photo_2026-05-15_00-31-57.jpg" alt="Escalada" class="w-full h-64 object-cover">
+                    <div class="p-4"><p class="text-xs font-medium uppercase tracking-widest text-zinc-500">Fotografía / Deportes</p></div>
+                </div>
+
+                <div class="media-card overflow-hidden rounded-2xl bg-zinc-800">
+                    <img src="photo_2026-05-14_20-44-04.jpg" alt="Outdoors" class="w-full h-64 object-cover">
+                    <div class="p-4"><p class="text-xs font-medium uppercase tracking-widest text-zinc-500">Grupos de turismo</p></div>
+                </div>
+
+                <div class="media-card overflow-hidden rounded-2xl bg-zinc-800">
+                    <img src="photo_2026-05-15_00-31-40.jpg" alt="Diseño" class="w-full h-64 object-cover">
+                    <div class="p-4"><p class="text-xs font-medium uppercase tracking-widest text-zinc-500">Diseño Gráfico</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6 italic">¿Tienes un proyecto?</h2>
+            <p class="text-zinc-500 mb-10">Trabajemos juntos para llevar tu marca al siguiente nivel visual.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="mailto:dgboyrivas@gmail.com" class="px-8 py-4 border border-zinc-200 rounded-full text-sm font-semibold hover:bg-zinc-50 transition">dgboyrivas@gmail.com</a>
+                <a href="tel:+584125580234" class="px-8 py-4 bg-zinc-900 text-white rounded-full text-sm font-semibold hover:bg-zinc-800 transition">0412-5580234</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-zinc-100 text-center text-xs text-zinc-400 uppercase tracking-widest">
+        <p>&copy; 2026 Daniel Rivas.</p>
+    </footer>
+
+</body>
+</html>
